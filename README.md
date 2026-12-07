@@ -39,11 +39,11 @@ Horizontal ear holes Use the Hole tool on the two horizontal ears (70 mm center-
   3.Cast fillets Apply the Fillet tool with a radius of R2 along all intersecting edges between the hub, ribs, bosses, and base flange as indicated across Sections A-A, B-B, and C-C.
 
 ## INPUT
-<img width="992" height="700" alt="Screenshot 2026-12-07 104750" src="https://github.com/user-attachments/assets/58f6af9f-67c5-499a-980b-71dc4c373f5d" />
 <img width="892" height="631" alt="5 1" src="https://github.com/user-attachments/assets/2c2c8f15-5941-4841-8b88-eb4576142b54" />
 
 ## OUTPUT
 
+<img width="992" height="700" alt="Screenshot 2026-12-07 104750" src="https://github.com/user-attachments/assets/58f6af9f-67c5-499a-980b-71dc4c373f5d" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
